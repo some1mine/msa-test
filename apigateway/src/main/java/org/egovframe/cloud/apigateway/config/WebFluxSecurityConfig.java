@@ -33,14 +33,17 @@ public class WebFluxSecurityConfig {
 
     private final static String[] PERMITALL_ANTPATTERNS = {
             ReactiveAuthorization.AUTHORIZATION_URI, "/", "/csrf",
-            "/member-service/login", "/?*-service/api/v1/messages/**", "/api/v1/messages/**",
+            "/member-service/v3/api-docs/login", "/?*-service/v3/api-docs/messages/**", "/v3/api-docs/messages/**",
+            "/member-service/v3/api-docs/refresh/token",
             "/?*-service/actuator/?*", "/actuator/?*",
             "/actuator/gateway/**",
             "/pay-service/payments/**",
+            "/pay-service/v3/api-docs/search/**",
+//            "/pay-service/v3/api-docs/**",
             "/pay-service/toss-payment.html",
             "/v3/api-docs/**", "/?*-service/v3/api-docs", "/swagger*/**", "/webjars/**"
     };
-    private final static String USER_JOIN_ANTPATTERNS = "/member-service/api/v1/users";
+    private final static String USER_JOIN_ANTPATTERNS = "/member-service/v3/api-docs/users";
 
     /**
      * WebFlux 스프링 시큐리티 설정

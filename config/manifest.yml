@@ -7,6 +7,6 @@ applications:
     path: build/libs/config-0.1.jar # build 후 생성된 jar 위치
     buildpack: java_buildpack # cf buildpacks 명령어로 java buildpack 이름 확인
     env:
-      spring_profiles_active: prod
+      spring_profiles_active: native
       app_name: egov-config # logstash custom app name
       TZ: Asia/Seoul

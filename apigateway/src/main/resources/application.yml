@@ -5,6 +5,8 @@ spring:
   application:
     name: apigateway
   cloud:
+    bus:
+      enabled: false
     gateway:
       routes:
         - id: pay-service

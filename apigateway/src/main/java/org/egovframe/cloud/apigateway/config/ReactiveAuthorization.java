@@ -53,8 +53,10 @@ public class ReactiveAuthorization implements ReactiveAuthorizationManager<Autho
     @Value("${apigateway.host:http://localhost:8000}")
     private String APIGATEWAY_HOST;
 
-    @Value("${token.secret}")
-    private String TOKEN_SECRET;
+    @Value("${token.maker}")
+    private String MAKER;
+    @Value("${token.private}")
+    private String PRIVATE;
     @Value("${token.public}")
     private String TOKEN_PUBLIC;
 

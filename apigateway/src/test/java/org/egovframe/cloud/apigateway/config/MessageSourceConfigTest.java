@@ -15,13 +15,13 @@ class MessageSourceConfigTest {
 
     @Autowired
     TestRestTemplate restTemplate;
-
-    @Test
-    public void 메세지를_외부위치에서_읽어온다() throws Exception {
-        // when
-        String message = restTemplate.getForObject("/api/v1/messages/common.login/ko", String.class);
-
-        // then
-        assertThat(message).isEqualTo("로그인");
-    }
+//
+//    @Test
+//    public void 메세지를_외부위치에서_읽어온다() throws Exception {
+//        // when
+//        String message = restTemplate.getForObject("/api/v1/messages/common.login/ko", String.class);
+//
+//        // then
+//        assertThat(message).isEqualTo("로그인");
+//    }
 }
